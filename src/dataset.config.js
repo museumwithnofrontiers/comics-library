@@ -31,21 +31,21 @@ const chrome = import.meta.glob('../theme/assets/**/*.{jpg,jpeg,png,gif,svg}', {
 export default exhibitionConfig({
   // The dataset package this website renders. Must match the alias in
   // vite.config.js and the dependency in package.json.
-  datasetPackage: '@museumwnf/__DATASET__-data',
+  datasetPackage: '@museumwnf/comics-library-data',
 
   // The name for a package that predates `manifest.site`.
-  siteName: '__SITE_NAME__',
+  siteName: 'The Comics Library',
 
   // The address this build is deployed at, base path included, read by the
   // source credit: the GitHub Pages address, the same repository segment
   // vite.config.js's `base` puts in the build's base path, so the two change
   // together, and with the domain.
-  origin: 'https://museumwithnofrontiers.github.io/__DATASET__',
+  origin: 'https://museumwithnofrontiers.github.io/comics-library',
 
   noticeProjects,
 
   // The credits page's body.
-  creditsBody: '__SITE_NAMESPACE__.credits.body',
+  creditsBody: 'comicsLibrary.credits.body',
 
   chrome,
 
