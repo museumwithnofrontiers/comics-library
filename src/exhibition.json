@@ -1,1 +1,8 @@
-{}
+{
+  "legacyRoutes": false,
+  "home": { "item": "01a2320a-5392-7e18-8455-e404f2014370" },
+  "banner": { "item": "01a2320a-5694-78f9-b752-a7d16ab669a0" },
+  "timeline": false,
+  "popup": { "body": "comicsLibrary.popup.body" },
+  "hiddenPartners": []
+}
