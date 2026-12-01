@@ -1,8 +1,7 @@
 import { describeExhibitionSmoke } from '@museumwnf/viewer-layout/dxa/testing'
 import { catalogues as sharedTexts } from '@museumwnf/viewer-i18n/exhibition'
-import manifest from '@museumwnf/__DATASET__-data'
-import partnerNames from '@museumwnf/__DATASET__-data/translations/partners.en.json'
-import dynastyNames from '@museumwnf/__DATASET__-data/translations/dynasties.en.json'
+import manifest from '@museumwnf/comics-library-data'
+import partnerNames from '@museumwnf/comics-library-data/translations/partners.en.json'
 import ownTexts from '../locales/en.json'
 import config, { noticeProjects } from '../src/dataset.config.js'
 
@@ -18,6 +17,8 @@ describeExhibitionSmoke({
   ownTexts,
   manifest,
   partnerNames,
-  dynastyNames,
-  namespace: '__SITE_NAMESPACE__',
+  // No dynasty in this exhibition: the package ships no dynasties.en.json.
+  dynastyNames: {},
+  dynasties: false,
+  namespace: 'comicsLibrary',
 })
