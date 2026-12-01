@@ -1,3 +1,4 @@
 {
-  "comicsLibrary.credits.body": "TODO(texts): replaced by the texts PR (recipe step 5) — scripts/site-i18n extraction. Leave as-is until then."
+  "comicsLibrary.credits.body": "**The Comics Library** shows a private collection of bandes dessinées, built from the records of the inventory of Museum With No Frontiers.\n\nThe catalogue comes from the owner's BDGest' library; the synopses are the publishers' presentations, translated into English for this site. The covers, pages and back covers are reproduced from the albums and remain the property of their publishers.\n\nSite by the MWNF team.",
+  "comicsLibrary.popup.body": "**Welcome to The Comics Library**\n\nMore than a thousand albums, arranged by genre and series. Start with **ABOUT**, browse the **THEMES**, or search the whole **COLLECTION**.\n\n*Your MWNF Team*"
 }
